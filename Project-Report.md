@@ -27,3 +27,5 @@ These problems made me rethink the design all-together. Since attaching the comp
 * Original code highlighted in green.
 * Library reference highlighted in purple.
 ![](https://i.imgur.com/SgX0pMp.png)
+![](https://i.imgur.com/bfMxngu.png)
+![](https://i.imgur.com/9LdNMFP.png)
