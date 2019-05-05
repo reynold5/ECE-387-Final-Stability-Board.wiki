@@ -19,3 +19,9 @@ The original concept for this game involved building everything for the prototyp
 2. Attaching all of the required components (gyroscope, breadboards, display, and LED's) directly to the stability board, made the design was very clunky and aesthetically unpleasing. It also limited the amount of room the user had to rest their forearms or hands on the board with limited their movement in general.  
 
 These problems made me rethink the design all-together. Since attaching the components directly to the board caused aesthetic problems, I decided to make a prototype that would ideally work with stability boards of various sizes which would allow for the user to interchange the board if required, was aesthetically more pleasing, and easy to move and transport.  For these reasons, I decided to attach all required components for the game directly to a fitness mat used in conjunction with any board of the users choosing.  To compensate for boards of various sizes, the force sensors can be moved closer together or further apart.  
+
+**References Used:**
+
+* https://www.hackster.io/Arduino_Scuola/a-simple-simon-says-game-25ba99 - Copied code highlighted in blue
+* https://github.com/PunkyMunky64/buzzersimonsaysremix/blob/master/SimonSaysBuzzer/SimonSaysBuzzer.ino - Copied code highlighted in red.
+* Original code highlighted in green.
