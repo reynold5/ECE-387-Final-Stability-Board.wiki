@@ -26,3 +26,4 @@ These problems made me rethink the design all-together. Since attaching the comp
 * https://github.com/PunkyMunky64/buzzersimonsaysremix/blob/master/SimonSaysBuzzer/SimonSaysBuzzer.ino - Copied code highlighted in red.
 * Original code highlighted in green.
 * Library reference highlighted in purple.
+![](https://i.imgur.com/SgX0pMp.png)
