@@ -1,10 +1,11 @@
 **Project Overview:** 
 
-The following information pertains to my original design of a Simon Plank Challenge Game.  This design consists of a full functioning Simon game designed on a detached mat which can be used with any stability board. The goal of this game is to help increase the core strength of the user by making the plank exercise more fun. 
+The following information pertains to my original design of a Simon Plank Challenge Game (Figure 1).  This design consists of a full functioning Simon game designed on a detached mat which can be used with any stability board. The goal of this game is to help increase the core strength of the user by making the plank exercise more fun. 
 
 Video Demo of Simon Plank Challenge Game: https://www.youtube.com/watch?v=xcMPLdVxPXY
 
 ![](https://i.imgur.com/OE8Irwo.jpg)
+**Figure 1:** Game prototype.
 
 **How to Play:**
 
