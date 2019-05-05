@@ -6,7 +6,6 @@ Video Demo of Simon Plank Challenge Game: https://www.youtube.com/watch?v=xcMPLd
 
 ![](https://i.imgur.com/OE8Irwo.jpg)
 **Figure 1:** Game prototype.
-[https://gph.is/g/Zr1dnja](https://gph.is/g/Zr1dnja)
 
 **How to Play:**
 
