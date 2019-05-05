@@ -29,3 +29,13 @@ These problems made me rethink the design all-together. Since attaching the comp
 ![](https://i.imgur.com/SgX0pMp.png)
 ![](https://i.imgur.com/bfMxngu.png)
 ![](https://i.imgur.com/9LdNMFP.png)
+![](https://i.imgur.com/BfXgSwj.png)
+![](https://i.imgur.com/Jgje0ST.png)
+![](https://i.imgur.com/6bVVVmU.png)
+![](https://i.imgur.com/MC3zfJd.png)
+![](https://i.imgur.com/HDeQflX.png)
+![](https://i.imgur.com/vf6bECg.png)
+![](https://i.imgur.com/UPkgP9u.png)
+![](https://i.imgur.com/PMQgM8P.png)
+![](https://i.imgur.com/EJZ12pX.png)
+
