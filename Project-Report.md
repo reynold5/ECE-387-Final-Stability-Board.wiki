@@ -38,4 +38,5 @@ These problems made me rethink the design all-together. Since attaching the comp
 ![](https://i.imgur.com/UPkgP9u.png)
 ![](https://i.imgur.com/PMQgM8P.png)
 ![](https://i.imgur.com/EJZ12pX.png)
+![](https://i.imgur.com/gozJpTL.png)
 
