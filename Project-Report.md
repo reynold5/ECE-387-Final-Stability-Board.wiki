@@ -8,7 +8,7 @@ Video Demo of Simon Plank Challenge Game: https://www.youtube.com/watch?v=xcMPLd
 **Figure 1:** Game prototype.
 
 ![](https://i.imgur.com/eiZVNa1.png)
-**Figure 2:** Schematic diagram of plank challenge system, created using Fritzing  
+**Figure 2:** Schematic diagram of plank challenge system, created using Fritzing.  
 
 **How to Play:**
 
